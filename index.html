@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Αίθουσες Μελέτης - Βιβλιοθήκη Πανεπιστημίου</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Μετάβαση στο κυρίως περιεχόμενο</a>
+
+  <header class="site-header">
+    <p class="site-title">Αίθουσες Μελέτης - Βιβλιοθήκη Πανεπιστημίου</p>
+    <nav aria-label="Κύρια πλοήγηση">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Αίθουσες</a></li>
+        <li><a href="kratisi.html">Νέα κράτηση</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Αίθουσες και διαθεσιμότητα</h1>
+
+    <section aria-labelledby="info-title" class="intro">
+      <h2 id="info-title">Ωράριο και κανόνες χρήσης</h2>
+      <ul>
+        <li>Ωράριο λειτουργίας: Δευτέρα-Παρασκευή, 08:00-22:00.</li>
+        <li>Κάθε κράτηση διαρκεί από 1 έως 3 ώρες.</li>
+        <li>Η αίθουσα ελευθερώνεται αν δεν προσέλθετε εντός 15 λεπτών.</li>
+        <li>Επιτρέπεται μόνο ήσυχη μελέτη και ομαδική εργασία χωρίς θόρυβο.</li>
+      </ul>
+      <p>Τα δεδομένα της σελίδας είναι ψεύτικα και προορίζονται για εκπαιδευτική χρήση.</p>
+    </section>
+
+    <section aria-labelledby="filters-title" class="filters" role="search">
+      <h2 id="filters-title">Φίλτρα αναζήτησης</h2>
+      <div class="filter-grid">
+        <div class="field">
+          <label for="f-date">Ημερομηνία</label>
+          <input type="date" id="f-date" name="date">
+        </div>
+        <div class="field">
+          <label for="f-time">Ώρα έναρξης</label>
+          <select id="f-time" name="time">
+            <option value="">Όλες οι ώρες</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-cap">Ελάχιστη χωρητικότητα</label>
+          <select id="f-cap" name="capacity">
+            <option value="1">Οποιαδήποτε</option>
+            <option value="2">2 άτομα και άνω</option>
+            <option value="4">4 άτομα και άνω</option>
+            <option value="6">6 άτομα και άνω</option>
+            <option value="8">8 άτομα και άνω</option>
+          </select>
+        </div>
+      </div>
+      <button type="button" id="f-reset" class="btn btn-secondary">Καθαρισμός φίλτρων</button>
+    </section>
+
+    <section aria-labelledby="rooms-title">
+      <h2 id="rooms-title">Αίθουσες</h2>
+      <p id="result-count" role="status" aria-live="polite"></p>
+      <ul id="room-list" class="room-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <h2 class="footer-title">Επικοινωνία</h2>
+    <p>Βιβλιοθήκη Πανεπιστημίου, Πανεπιστημιούπολη, 157 84 Αθήνα</p>
+    <p>Τηλέφωνο: 210 000 0000 | Email: <a href="mailto:library@example.edu">library@example.edu</a></p>
+    <p>Εκπαιδευτικό παράδειγμα - όλα τα στοιχεία είναι ψεύτικα.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
